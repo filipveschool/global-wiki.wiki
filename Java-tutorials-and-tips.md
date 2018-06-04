@@ -24,6 +24,21 @@
 *  
 *  
 
+### flyway
+
+* https://javadeveloperzone.com/java-basic/flyway-repeatable-migration-example/
+* https://javadeveloperzone.com/spring-boot/spring-boot-flyway-java-based-migration-example/
+
+### rest
+
+* https://javadeveloperzone.com/spring-boot/spring-boot-rest-api-document-using-swagger/
+
+
+
+
+
+
+
 ### testing
 
 *  http://www.appsdeveloperblog.com/junit-test-expected-exception-example/
@@ -38,14 +53,41 @@
 ### mail sending
 
 *  https://smarterco.de/sending-mails-with-spring/
+*  https://dzone.com/articles/integrate-sendgrid-with-a-spring-boot-and-java-app
+*  http://www.monirthought.com/2017/12/SendGrid-Email-API-integration-with-Spring-Boot-REST-Application.html
 *  
-*  
+
+### relationships
+
+* https://hellokoding.com/jpa-many-to-many-extra-columns-relationship-mapping-example-with-spring-boot-maven-and-mysql/
+* https://hellokoding.com/jpa-many-to-many-relationship-mapping-example-with-spring-boot-maven-and-mysql/
+* https://hellokoding.com/jpa-one-to-many-relationship-mapping-example-with-spring-boot-maven-and-mysql/
+* https://hellokoding.com/jpa-one-to-one-shared-primary-key-relationship-mapping-example-with-spring-boot-maven-and-mysql/
+* https://hellokoding.com/jpa-one-to-one-foreignkey-relationship-example-with-spring-boot-maven-and-mysql/
+* https://hellokoding.com/jpa-many-to-many-extra-columns-relationship-mapping-example-with-spring-boot-hsql/
+* https://hellokoding.com/jpa-many-to-many-relationship-mapping-example-with-spring-boot-hsql/
+* https://hellokoding.com/jpa-one-to-many-relationship-mapping-example-with-spring-boot-hsql/
+* https://hellokoding.com/jpa-one-to-one-shared-primary-key-relationship-mapping-example-with-spring-boot-hsql/
+* https://hellokoding.com/jpa-one-to-one-foreign-key-relationship-mapping-example-with-spring-boot-hsql/
+
 
 ### scheduling
 
 *  https://lankydanblog.com/2018/02/04/running-on-time-with-springs-scheduled-tasks/
 *  
 *  
+
+### spring boot general
+
+
+
+https://javadeveloperzone.com/spring-boot/spring-boot-yml-properties-example/
+
+https://javadeveloperzone.com/spring-boot/spring-boot-request-routing-example/
+
+https://javadeveloperzone.com/spring-boot/spring-boot-endpoints-disable-security/
+
+https://javadeveloperzone.com/spring-boot/spring-boot-random-server-port/
 
 ## tips
 
