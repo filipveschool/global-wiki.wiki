@@ -27,9 +27,6 @@
 * http://therealdanvega.com/blog/2017/06/26/spring-boot-configuration-using-yaml
 
 * http://therealdanvega.com/blog/2017/06/21/spring-boot-properties-setting-locale
-
-* http://therealdanvega.com/blog/2017/06/14/spring-boot-defining-requestmapping-handler-methods
-
 * http://therealdanvega.com/blog/2017/05/17/spring-component-vs-bean
 
 * http://therealdanvega.com/blog/2017/05/15/getting-started-spring-boot-actuator
