@@ -8,3 +8,6 @@ https://hellokoding.com/hello-single-sign-on-sso-with-json-web-token-jwt-spring-
 https://auth0.com/blog/implementing-jwt-authentication-on-spring-boot/
 
 https://auth0.com/blog/securing-spring-boot-with-jwts/
+* https://g00glen00b.be/spring-boot-jwt/
+* https://medium.com/@tharsan_mora/secure-your-spring-restful-apis-with-jwt-a-real-world-example-bfdd2679db5f
+* https://medium.com/@abuarquemf/jwt-add-stateless-authentication-to-your-microservices-637a2de23c9d
