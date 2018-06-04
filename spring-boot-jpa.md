@@ -5,5 +5,9 @@
 *  http://www.appsdeveloperblog.com/restful-web-service-to-save-a-new-user-in-database/
 *  https://smarterco.de/jpa-creating-a-base-entity/
 *  
+https://javadeveloperzone.com/spring-boot/spring-boot-jpa-call-mysql-procedure/
+
+https://javadeveloperzone.com/spring-boot/spring-boot-jpa-mysql-example/
+
 *  
 *  
