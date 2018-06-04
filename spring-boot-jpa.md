@@ -4,16 +4,12 @@
 *  http://www.appsdeveloperblog.com/spring-mvc-and-jpa-save-to-a-database/
 *  http://www.appsdeveloperblog.com/restful-web-service-to-save-a-new-user-in-database/
 *  https://smarterco.de/jpa-creating-a-base-entity/
-*  
-https://javadeveloperzone.com/spring-boot/spring-boot-jpa-call-mysql-procedure/
-
-https://javadeveloperzone.com/spring-boot/spring-boot-jpa-mysql-example/
-
-*  
+*  https://javadeveloperzone.com/spring-boot/spring-boot-jpa-call-mysql-procedure/
+* https://javadeveloperzone.com/spring-boot/spring-boot-jpa-mysql-example/
 *  http://sundaydevblog.com/blog/post/custom-json-serializer-with-jackson-jpa-methods-jpql-and-native-sql-calls
 
-http://sundaydevblog.com/blog/post/spring-boot-mapping-entities-with-jpa--hibernate
+* http://sundaydevblog.com/blog/post/spring-boot-mapping-entities-with-jpa--hibernate
 
-http://sundaydevblog.com/blog/post/mysql-and-hibernate-with-spring-boot---part-1
+* http://sundaydevblog.com/blog/post/mysql-and-hibernate-with-spring-boot---part-1
 
-http://sundaydevblog.com/blog/post/mysql-and-hibernate-with-spring-boot---part-2
+* http://sundaydevblog.com/blog/post/mysql-and-hibernate-with-spring-boot---part-2
