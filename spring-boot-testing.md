@@ -10,7 +10,8 @@
 *  https://lankydanblog.com/2017/03/04/writing-your-f-i-r-s-t-unit-tests/
 *  https://www.toptal.com/java/a-guide-to-everyday-mockito
 *  https://www.toptal.com/java/getting-started-with-junit
-*  
+*  http://sundaydevblog.com/blog/post/how-to-do-integrity-and-mock-test-with-junit-and-mockito-for-spring-rest
+
 *  
 
 
