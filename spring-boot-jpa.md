@@ -10,4 +10,10 @@ https://javadeveloperzone.com/spring-boot/spring-boot-jpa-call-mysql-procedure/
 https://javadeveloperzone.com/spring-boot/spring-boot-jpa-mysql-example/
 
 *  
-*  
+*  http://sundaydevblog.com/blog/post/custom-json-serializer-with-jackson-jpa-methods-jpql-and-native-sql-calls
+
+http://sundaydevblog.com/blog/post/spring-boot-mapping-entities-with-jpa--hibernate
+
+http://sundaydevblog.com/blog/post/mysql-and-hibernate-with-spring-boot---part-1
+
+http://sundaydevblog.com/blog/post/mysql-and-hibernate-with-spring-boot---part-2
