@@ -2,7 +2,6 @@
 
 * https://javadeveloperzone.com/spring-boot/spring-boot-cloud-eureka-client-example/
 * https://javadeveloperzone.com/spring-boot/spring-boot-cloud-eureka-server-example/
-* https://javadeveloperzone.com/spring-boot/spring-session-listener-example/
 * https://javadeveloperzone.com/spring-boot/spring-boot-tutorial/
 * https://javadeveloperzone.com/spring-boot/spring-boot-get-application-arguments/
 * https://javadeveloperzone.com/maven/generate-javadoc-using-maven/
