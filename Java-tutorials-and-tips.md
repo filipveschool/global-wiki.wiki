@@ -21,7 +21,6 @@
 * https://www.codebyamir.com/blog/java-developers-guide-to-online-payments-with-stripe
 * https://www.codebyamir.com/blog/web-storage-api-localstorage-sessionstorage
 * https://www.codebyamir.com/blog/populate-a-select-dropdown-list-with-json
-* https://www.codebyamir.com/blog/spring-framework-essentials-bean-scopes-part-1
 * https://www.codebyamir.com/blog/java-developers-guide-to-ssl-certificates
 * https://auth0.com/blog/integrating-spring-data-jpa-postgresql-liquibase/
 
