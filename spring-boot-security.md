@@ -7,7 +7,8 @@
 *  http://www.appsdeveloperblog.com/restful-web-service-authenticate-user-issue-access-token/
 *  http://www.appsdeveloperblog.com/encrypt-user-password-example-java/
 *  http://www.appsdeveloperblog.com/generate-secure-password-java/
-*  
+*  https://javadeveloperzone.com/spring-boot/spring-security-multiple-users-sessions-single-browser/
+
 *  
 *  
 *  
