@@ -3,16 +3,6 @@
 ## tutorials
 
 
-### JPA
-
-*  http://www.appsdeveloperblog.com/add-mysql-support-to-spring-boot-web-app/
-*  http://www.appsdeveloperblog.com/spring-mvc-and-jpa-save-to-a-database/
-*  http://www.appsdeveloperblog.com/restful-web-service-to-save-a-new-user-in-database/
-*  https://smarterco.de/jpa-creating-a-base-entity/
-*  
-*  
-*  
-
 ### flyway
 
 * https://javadeveloperzone.com/java-basic/flyway-repeatable-migration-example/
