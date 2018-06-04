@@ -33,3 +33,4 @@ http://therealdanvega.com/blog/2017/06/14/spring-boot-defining-requestmapping-ha
 http://therealdanvega.com/blog/2017/05/17/spring-component-vs-bean
 
 http://therealdanvega.com/blog/2017/05/15/getting-started-spring-boot-actuator
+https://javadeveloperzone.com/spring-boot/spring-boot-restful-web-services-with-jpa-example/
