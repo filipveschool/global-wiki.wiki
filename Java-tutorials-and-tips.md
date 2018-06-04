@@ -12,7 +12,6 @@
 * https://javadeveloperzone.com/spring-boot/spring-boot-devtools-configuration-intellij/
 * https://javadeveloperzone.com/spring-mvc/spring-mvc-cron-scheduler/
 * https://javadeveloperzone.com/spring-mvc/spring-get-post-annorations/
-* https://www.toptal.com/hibernate/build-multitenant-java-hibernate
 * https://www.toptal.com/java/top-10-most-common-java-development-mistakes
 * https://www.codebyamir.com/blog/using-stringutils-from-apache-commons-lang-3
 * https://www.codebyamir.com/blog/spring-mvc-essentials-requestmapping-pathvariable-annotations
