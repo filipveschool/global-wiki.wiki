@@ -17,7 +17,7 @@
 *  http://www.springboottutorial.com/spring-boot-validation-for-rest-services
 *  http://therealdanvega.com/blog/2017/05/01/add-validation-spring-entities
 *  http://therealdanvega.com/blog/2017/05/01/add-validation-spring-entities
-*  
+*  https://lmonkiewicz.com/programming/get-noticed-2017/spring-boot-rest-request-validation/
 *  
 *  
 *  
