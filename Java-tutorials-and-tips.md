@@ -46,11 +46,8 @@
 *  http://www.appsdeveloperblog.com/test-restful-web-service-junit-mockito/
 *  https://lankydanblog.com/2017/03/26/testing-data-transfer-objects-and-rest-controllers-in-spring-boot/
 *  https://lankydanblog.com/2017/03/04/writing-your-f-i-r-s-t-unit-tests/
-*  
-
-https://www.toptal.com/java/a-guide-to-everyday-mockito
-
-https://www.toptal.com/java/getting-started-with-junit
+*  https://www.toptal.com/java/a-guide-to-everyday-mockito
+*  https://www.toptal.com/java/getting-started-with-junit
 *  
 *  
 
