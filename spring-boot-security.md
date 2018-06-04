@@ -9,8 +9,20 @@
 *  http://www.appsdeveloperblog.com/generate-secure-password-java/
 *  https://javadeveloperzone.com/spring-boot/spring-security-multiple-users-sessions-single-browser/
 https://javadeveloperzone.com/spring-boot/spring-boot-security-login-example-database/
+https://javadeveloperzone.com/spring-boot/spring-security-custom-success-or-fail-handler/
+*  https://javadeveloperzone.com/spring-boot/spring-security-digest-authentication-example/
 
-*  
+https://javadeveloperzone.com/spring-boot/spring-security-custom-rolevoter-example/
+
+https://javadeveloperzone.com/spring-mvc/spring-security-with-hibernate-example/
+
+https://javadeveloperzone.com/spring-mvc/spring-security-csrf-example/
+
+https://javadeveloperzone.com/common-error/role-not-start-role_-since-automatically-inserted-got-role_admin/
+
+https://javadeveloperzone.com/spring-mvc/spring-security-example/
+
+https://javadeveloperzone.com/spring-boot/spring-security-custom-authentication-provider-example/
 https://javadeveloperzone.com/spring-security/spring-security-oauth2-success-or-failed-event-listener/
 
 https://javadeveloperzone.com/spring-security/spring-security-5-in-memory-basic-authentication-example/
