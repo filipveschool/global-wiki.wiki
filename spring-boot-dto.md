@@ -11,4 +11,5 @@
 *  https://www.javadevjournal.com/spring/data-conversion-spring-rest-api/
 *  https://smarterco.de/spring-data-jpa-query-result-to-dto/
 *  http://www.appsdeveloperblog.com/dto-to-entity-and-entity-to-dto-conversion/
-*  
+*  https://auth0.com/blog/automatically-mapping-dto-to-entity-on-spring-boot-apis/
+
