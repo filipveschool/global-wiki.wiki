@@ -34,3 +34,6 @@ http://therealdanvega.com/blog/2017/05/17/spring-component-vs-bean
 
 http://therealdanvega.com/blog/2017/05/15/getting-started-spring-boot-actuator
 https://javadeveloperzone.com/spring-boot/spring-boot-restful-web-services-with-jpa-example/
+https://www.codebyamir.com/blog/forgot-password-feature-with-java-and-spring-boot
+
+https://www.codebyamir.com/blog/user-account-registration-with-spring-boot
