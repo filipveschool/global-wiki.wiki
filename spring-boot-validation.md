@@ -2,6 +2,7 @@
 * [ ] http://www.baeldung.com/spring-mvc-custom-validator
 * [ ] http://www.baeldung.com/registration-password-strength-and-rules
 * [ ] http://www.baeldung.com/spring-dynamic-dto-validation
+* [ ] http://www.baeldung.com/javax-validation
 * [ ] https://blog.codecentric.de/en/2017/11/dynamic-validation-spring-boot-validation/
 * [ ] http://www.springboottutorial.com/spring-boot-validation-for-rest-services
 * [ ] http://www.baeldung.com/spring-data-rest-validators
