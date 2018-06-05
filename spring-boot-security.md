@@ -18,3 +18,14 @@
 * [ ] https://javadeveloperzone.com/spring-security/spring-security-oauth2-success-or-failed-event-listener/
 * [ ] https://javadeveloperzone.com/spring-security/spring-security-5-in-memory-basic-authentication-example/
 * [ ] http://www.baeldung.com/spring-security-5-password-storage
+* [ ] http://www.baeldung.com/spring-security-granted-authority-vs-role
+* [ ] 
+* [ ] 
+* [ ] 
+* [ ] 
+* [ ] 
+* [ ] 
+* [ ] 
+* [ ] 
+* [ ] 
+* [ ] 
