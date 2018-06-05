@@ -17,4 +17,12 @@
 * [ ]  https://www.codebyamir.com/blog/populate-a-select-dropdown-list-with-json
 * [ ]  https://www.codebyamir.com/blog/java-developers-guide-to-ssl-certificates
 * [ ]  https://auth0.com/blog/integrating-spring-data-jpa-postgresql-liquibase/
+* [ ] https://www.jianshu.com/p/bc573e0b4f91
+* [ ] 
+* [ ] 
+* [ ] 
+* [ ] 
+* [ ] 
+* [ ] 
+* [ ] 
 
