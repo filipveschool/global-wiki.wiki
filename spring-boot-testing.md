@@ -13,10 +13,19 @@
 * [ ] http://www.baeldung.com/mockito-2-java-8
 * [ ] http://www.baeldung.com/spring-boot-testing
 * [ ] http://www.baeldung.com/junit5-dynamic-tests
+* [ ] http://www.baeldung.com/junit-5
+* [ ] http://www.baeldung.com/integration-testing-in-spring
+* [ ] http://www.baeldung.com/mockito-annotations
+* [ ] http://www.baeldung.com/mockito-behavior
+* [ ] http://www.baeldung.com/mockito-verify
 * [ ] 
 * [ ] 
 * [ ] 
 * [ ] 
 * [ ] 
-
+* [ ] 
+* [ ] 
+* [ ] 
+* [ ] 
+* [ ] 
 
