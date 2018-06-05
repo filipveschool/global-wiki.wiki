@@ -23,7 +23,7 @@
 * [ ] http://www.baeldung.com/spring-cloud-security
 * [ ] http://www.baeldung.com/spring-security-multiple-entry-points
 * [ ] http://www.baeldung.com/spring-security-multiple-auth-providers
-* [ ] 
+* [ ] http://www.baeldung.com/spring-security-restrict-authentication-by-geography
 * [ ] 
 * [ ] 
 * [ ] 
