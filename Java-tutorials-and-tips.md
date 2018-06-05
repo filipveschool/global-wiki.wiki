@@ -1,6 +1,6 @@
 ## rest
 
-* [ ] https://javadeveloperzone.com/spring-boot/spring-boot-cloud-eureka-client-example/
+* [x] https://javadeveloperzone.com/spring-boot/spring-boot-cloud-eureka-client-example/
 * [x] https://javadeveloperzone.com/spring-boot/spring-boot-cloud-eureka-server-example/
 * [ ]  https://javadeveloperzone.com/spring-boot/spring-boot-tutorial/
 * [ ]  https://javadeveloperzone.com/maven/generate-javadoc-using-maven/
