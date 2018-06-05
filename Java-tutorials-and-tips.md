@@ -32,6 +32,24 @@
 * [ ] http://www.baeldung.com/design-a-user-friendly-java-library
 * [ ] http://www.baeldung.com/reading-file-in-java
 * [ ] http://www.baeldung.com/facebook-authentication-with-spring-security-and-social
+* [ ] http://www.baeldung.com/spring-cors
+* [ ] http://www.baeldung.com/java-images
+* [ ] http://www.baeldung.com/spring-mvc-image-media-data
+* [ ] http://www.baeldung.com/spring-file-upload
+* [ ] http://www.baeldung.com/spring-mvc-content-negotiation-json-xml
+* [ ] http://www.baeldung.com/spring-annotation-bean-pre-processor
+* [ ] http://www.baeldung.com/java-base64-encode-and-decode
+* [ ] http://www.baeldung.com/jackson-bidirectional-relationships-and-infinite-recursion
+* [ ] http://www.baeldung.com/spring-async
+* [ ] http://www.baeldung.com/java-random-string
+* [ ] http://www.baeldung.com/properties-with-spring
+* [ ] http://www.baeldung.com/spring_social_twitter_setup
+* [ ] 
+* [ ] 
+* [ ] 
+* [ ] 
+* [ ] 
+* [ ] 
 * [ ] 
 * [ ] 
 * [ ] 
