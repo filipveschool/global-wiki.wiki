@@ -23,6 +23,6 @@
 * [ ] http://www.baeldung.com/java-comparator-comparable
 * [ ] http://www.baeldung.com/spring-controller-return-image-file
 * [ ] http://www.baeldung.com/spring-value-annotation
-* [ ] 
+* [ ] http://www.baeldung.com/java-stripe-api
 * [ ] 
 
