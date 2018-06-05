@@ -22,7 +22,7 @@
 * [ ] http://dolszewski.com/java/java-8-optional-use-cases/
 * [ ] http://www.baeldung.com/java-comparator-comparable
 * [ ] http://www.baeldung.com/spring-controller-return-image-file
-* [ ] 
+* [ ] http://www.baeldung.com/spring-value-annotation
 * [ ] 
 * [ ] 
 
