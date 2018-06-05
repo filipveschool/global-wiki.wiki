@@ -26,6 +26,18 @@
 * [ ] http://www.baeldung.com/spring-security-restrict-authentication-by-geography
 * [ ] http://www.baeldung.com/spring-security-cache-control-headers
 * [ ] http://www.baeldung.com/java-config-spring-security
+* [ ] http://www.baeldung.com/spring-security-two-factor-authentication-with-soft-token
+* [ ] 
+* [ ] 
+* [ ] 
+* [ ] 
+* [ ] 
+* [ ] 
+* [ ] 
+* [ ] 
+* [ ] 
+* [ ] 
+* [ ] 
 * [ ] 
 * [ ] 
 * [ ] 
