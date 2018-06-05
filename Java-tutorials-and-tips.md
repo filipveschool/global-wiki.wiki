@@ -18,7 +18,7 @@
 * [ ]  https://www.codebyamir.com/blog/java-developers-guide-to-ssl-certificates
 * [ ]  https://auth0.com/blog/integrating-spring-data-jpa-postgresql-liquibase/
 * [ ] https://www.jianshu.com/p/bc573e0b4f91
-* [ ] 
+* [ ] https://stackoverflow.com/questions/32997352/what-is-the-difference-between-putting-a-property-on-application-yml-or-bootstra
 * [ ] 
 * [ ] 
 * [ ] 
