@@ -26,7 +26,7 @@
 * [ ] http://www.baeldung.com/java-stripe-api
 * [ ] http://www.baeldung.com/jhipster-microservices
 * [ ] http://www.baeldung.com/java-uuid
-* [ ] 
+* [ ] http://www.baeldung.com/java-between-dates
 * [ ] 
 * [ ] 
 * [ ] 
