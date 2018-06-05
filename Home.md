@@ -1,5 +1,7 @@
 Welcome to the global-wiki wiki!
 
+* [ ] memorynotfound.com nog helemaal doorpluizen voor de artikels
+* [ ] baeldung.com nog helemaal doorpluizen voor de artikels
 
 ## Interesting articles
 
