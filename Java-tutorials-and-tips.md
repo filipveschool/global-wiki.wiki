@@ -29,7 +29,7 @@
 * [ ] http://www.baeldung.com/java-between-dates
 * [ ] http://www.baeldung.com/quartz
 * [ ] http://www.baeldung.com/cron-expressions
-* [ ] 
+* [ ] http://www.baeldung.com/design-a-user-friendly-java-library
 * [ ] 
 * [ ] 
 * [ ] 
