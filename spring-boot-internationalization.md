@@ -9,6 +9,11 @@
 * [ ] https://stackoverflow.com/questions/40165151/how-to-handle-multiple-files-and-messages-for-internationalization-in-spring
 * [ ] https://stackoverflow.com/questions/34397070/spring-mvc-i18n-validation-error-messages
 * [ ] http://dolszewski.com/spring/custom-validation-annotation-in-spring/
+* [ ] https://www.javaquery.com/2018/05/spring-internationalizationi18n-example.html
+* [ ] https://stackoverflow.com/questions/50390954/spring-boot-post-request-model-validation
+* [ ] https://stackoverflow.com/questions/45692179/spring-boot-validation-message-is-not-being-resolved
+* [ ] 
+* [ ] 
 * [ ] 
 * [ ] 
 * [ ] 
