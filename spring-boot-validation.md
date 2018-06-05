@@ -24,7 +24,7 @@
 ## important
 
 * [ ] https://docs.jboss.org/hibernate/stable/validator/reference/en-US/html_single/#section-message-interpolation
-
+* [ ] https://github.com/spring-projects/spring-boot/issues/9652
 ``
 Resolve any message parameters by using them as key for the resource bundle ValidationMessages. If this bundle contains an entry for a given message parameter, that parameter will be replaced in the message with the corresponding value from the bundle. This step will be executed recursively in case the replaced value again contains message parameters. The resource bundle is expected to be provided by the application developer, e.g. by adding a file named ValidationMessages.properties to the classpath. You can also create localized error messages by providing locale specific variations of this bundle, such as ValidationMessages_en_US.properties. By default, the JVM’s default locale (Locale#getDefault()) will be used when looking up messages in the bundle.
 ``
