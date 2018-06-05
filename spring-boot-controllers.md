@@ -8,3 +8,4 @@
 * http://www.appsdeveloperblog.com/spring-mvc-postmapping-getmapping-putmapping-deletemapping/
 * http://www.baeldung.com/http-put-patch-difference-spring
 * [ ] http://www.baeldung.com/spring-new-requestmapping-shortcuts
+* [ ] http://www.baeldung.com/spring-requestmapping
