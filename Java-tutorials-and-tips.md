@@ -6,7 +6,7 @@
 * [ ]  https://javadeveloperzone.com/maven/generate-javadoc-using-maven/
 * [ ]  https://javadeveloperzone.com/java-basic/java-create-directory/
 * [ ]  https://javadeveloperzone.com/spring-boot/spring-boot-profiles-example/
-* [ ]  https://javadeveloperzone.com/spring-boot/spring-boot-devtools-configuration-intellij/
+* [x]  https://javadeveloperzone.com/spring-boot/spring-boot-devtools-configuration-intellij/
 * [ ]  https://javadeveloperzone.com/spring-mvc/spring-mvc-cron-scheduler/
 * [ ]  https://javadeveloperzone.com/spring-mvc/spring-get-post-annorations/
 * [ ]  https://www.toptal.com/java/top-10-most-common-java-development-mistakes
