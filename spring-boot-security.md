@@ -24,7 +24,7 @@
 * [ ] http://www.baeldung.com/spring-security-multiple-entry-points
 * [ ] http://www.baeldung.com/spring-security-multiple-auth-providers
 * [ ] http://www.baeldung.com/spring-security-restrict-authentication-by-geography
-* [ ] 
+* [ ] http://www.baeldung.com/spring-security-cache-control-headers
 * [ ] 
 * [ ] 
 * [ ] 
