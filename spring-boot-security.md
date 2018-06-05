@@ -39,6 +39,20 @@
 * [ ] http://www.baeldung.com/registration-restful-api
 * [ ] http://www.baeldung.com/spring-security-registration-verification-email
 * [ ] http://www.baeldung.com/spring-security-authentication-and-registration
+* [ ] http://www.baeldung.com/spring-security-registration-i-forgot-my-password
+* [ ] http://www.baeldung.com/spring-security-block-brute-force-authentication-attempts
+* [ ] http://www.baeldung.com/role-and-privilege-for-spring-security-registration
+* [ ] http://www.baeldung.com/spring-security-registration-password-encoding-bcrypt
+* [ ] http://www.baeldung.com/registration-verify-user-by-email
+* [ ] http://www.baeldung.com/spring-security-login-error-handling-localization
+* [ ] http://www.baeldung.com/spring-security-persistent-remember-me
+* [ ] http://www.baeldung.com/securing-a-restful-web-service-with-spring-security
+* [ ] http://www.baeldung.com/get-user-in-spring-security
+* [ ] http://www.baeldung.com/spring-security-authentication-provider
+* [ ] 
+* [ ] 
+* [ ] 
+* [ ] 
 * [ ] 
 * [ ] 
 * [ ] 
