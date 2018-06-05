@@ -10,3 +10,6 @@
 * [ ] https://stackoverflow.com/questions/34397070/spring-mvc-i18n-validation-error-messages
 * [ ] http://dolszewski.com/spring/custom-validation-annotation-in-spring/
 * [ ] 
+* [ ] 
+* [ ] 
+* [ ] 
