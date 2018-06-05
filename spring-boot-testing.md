@@ -12,7 +12,7 @@
 * [ ] http://www.baeldung.com/mockito-final
 * [ ] http://www.baeldung.com/mockito-2-java-8
 * [ ] http://www.baeldung.com/spring-boot-testing
-* [ ] 
+* [ ] http://www.baeldung.com/junit5-dynamic-tests
 * [ ] 
 * [ ] 
 * [ ] 
