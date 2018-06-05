@@ -18,7 +18,7 @@
 * [ ] http://www.baeldung.com/mockito-annotations
 * [ ] http://www.baeldung.com/mockito-behavior
 * [ ] http://www.baeldung.com/mockito-verify
-* [ ] 
+* [ ] http://www.baeldung.com/injecting-mocks-in-spring
 * [ ] 
 * [ ] 
 * [ ] 
