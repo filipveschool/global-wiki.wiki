@@ -1,0 +1,1 @@
+* [ ] http://www.baeldung.com/java-application-logs-to-elastic-stack
