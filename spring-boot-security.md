@@ -49,11 +49,11 @@
 * [ ] http://www.baeldung.com/securing-a-restful-web-service-with-spring-security
 * [ ] http://www.baeldung.com/get-user-in-spring-security
 * [ ] http://www.baeldung.com/spring-security-authentication-provider
-* [ ] 
-* [ ] 
-* [ ] 
-* [ ] 
-* [ ] 
+* [ ] http://www.baeldung.com/spring-security-basic-authentication
+* [ ] http://www.baeldung.com/security-spring
+* [ ] http://www.baeldung.com/spring-security-logout
+* [ ] http://www.baeldung.com/security-none-filters-none-access-permitAll
+* [ ] http://www.baeldung.com/authentication-against-a-third-party-service
 * [ ] 
 * [ ] 
 * [ ] 
