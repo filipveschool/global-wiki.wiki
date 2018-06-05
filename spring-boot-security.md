@@ -20,7 +20,7 @@
 * [ ] http://www.baeldung.com/spring-security-5-password-storage
 * [ ] http://www.baeldung.com/spring-security-granted-authority-vs-role
 * [ ] http://www.baeldung.com/spring-security-auto-login-user-after-registration
-* [ ] 
+* [ ] http://www.baeldung.com/spring-cloud-security
 * [ ] 
 * [ ] 
 * [ ] 
