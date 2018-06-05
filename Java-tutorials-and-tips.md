@@ -21,7 +21,7 @@
 * [ ] https://stackoverflow.com/questions/32997352/what-is-the-difference-between-putting-a-property-on-application-yml-or-bootstra
 * [ ] http://dolszewski.com/java/java-8-optional-use-cases/
 * [ ] http://www.baeldung.com/java-comparator-comparable
-* [ ] 
+* [ ] http://www.baeldung.com/spring-controller-return-image-file
 * [ ] 
 * [ ] 
 * [ ] 
