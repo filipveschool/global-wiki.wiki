@@ -3,7 +3,7 @@
 * [ ] http://www.baeldung.com/spring-cloud-bootstrapping
 * [ ] http://www.baeldung.com/intro-to-feign
 * [ ] http://www.baeldung.com/spring-cloud-netflix-eureka
-* [ ] 
+* [ ] http://www.baeldung.com/hystrix-integration-with-spring-aop
 * [ ] 
 * [ ] 
 * [ ] 
