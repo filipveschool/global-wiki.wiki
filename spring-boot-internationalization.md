@@ -1,12 +1,12 @@
 * [x] https://phraseapp.com/blog/posts/spring-boot-internationalization/
-* [ ] 
-* [ ] 
-* [ ] 
-* [ ] 
-* [ ] 
-* [ ] 
-* [ ] 
-* [ ] 
-* [ ] 
-* [ ] 
+* [ ] http://leon.radley.se/2017/01/spring-boot-message-source-urls/
+* [ ] https://blog.andresteingress.com/2017/10/06/spring-messagesource-beans.html
+* [ ] https://www.javadevjournal.com/spring-boot/spring-boot-internationalization/
+* [ ] http://www.baeldung.com/spring-boot-internationalization
+* [ ] https://www.logicbig.com/tutorials/spring-framework/spring-core/message-sources.html
+* [ ] https://gist.github.com/AWolf81/d3ca839e711810345e42
+* [ ] https://blog.codecentric.de/en/2017/08/localization-spring-security-error-messages-spring-boot/
+* [ ] https://stackoverflow.com/questions/40165151/how-to-handle-multiple-files-and-messages-for-internationalization-in-spring
+* [ ] https://stackoverflow.com/questions/34397070/spring-mvc-i18n-validation-error-messages
+* [ ] http://dolszewski.com/spring/custom-validation-annotation-in-spring/
 * [ ] 
