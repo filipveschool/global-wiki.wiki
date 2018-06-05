@@ -10,7 +10,7 @@
 * [ ] http://sundaydevblog.com/blog/post/how-to-do-integrity-and-mock-test-with-junit-and-mockito-for-spring-rest
 * [ ] http://www.baeldung.com/mockito-exceptions
 * [ ] http://www.baeldung.com/mockito-final
-* [ ] 
+* [ ] http://www.baeldung.com/mockito-2-java-8
 * [ ] 
 * [ ] 
 * [ ] 
