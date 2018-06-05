@@ -13,9 +13,6 @@
 * [ ] https://lankydanblog.com/2017/01/18/methodreference/
 * [ ] https://lankydanblog.com/2017/01/14/a-little-lambda-tutorial/
 * [ ] https://javadeveloperzone.com/java-basic/java-find-duplicate-objects-in-list/
-
-* https://javadeveloperzone.com/java-basic/java-read-all-files-in-directory/
-
-* https://javadeveloperzone.com/java-basic/java-create-temporary-file/
-
-* https://javadeveloperzone.com/java-basic/java-stream-find-first-example/
+* [ ] https://javadeveloperzone.com/java-basic/java-read-all-files-in-directory/
+* [ ] https://javadeveloperzone.com/java-basic/java-create-temporary-file/
+* [ ] https://javadeveloperzone.com/java-basic/java-stream-find-first-example/
