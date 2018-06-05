@@ -35,8 +35,10 @@
 * [ ] http://www.baeldung.com/spring-security-csrf
 * [ ] http://www.baeldung.com/updating-your-password/
 * [ ] http://www.baeldung.com/registration-password-strength-and-rules
-* [ ] 
-* [ ] 
+* [ ] http://www.baeldung.com/spring-security-registration
+* [ ] http://www.baeldung.com/registration-restful-api
+* [ ] http://www.baeldung.com/spring-security-registration-verification-email
+* [ ] http://www.baeldung.com/spring-security-authentication-and-registration
 * [ ] 
 * [ ] 
 * [ ] 
