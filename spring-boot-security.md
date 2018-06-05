@@ -19,7 +19,7 @@
 * [ ] https://javadeveloperzone.com/spring-security/spring-security-5-in-memory-basic-authentication-example/
 * [ ] http://www.baeldung.com/spring-security-5-password-storage
 * [ ] http://www.baeldung.com/spring-security-granted-authority-vs-role
-* [ ] 
+* [ ] http://www.baeldung.com/spring-security-auto-login-user-after-registration
 * [ ] 
 * [ ] 
 * [ ] 
