@@ -27,14 +27,14 @@
 * [ ] http://www.baeldung.com/spring-security-cache-control-headers
 * [ ] http://www.baeldung.com/java-config-spring-security
 * [ ] http://www.baeldung.com/spring-security-two-factor-authentication-with-soft-token
-* [ ] 
-* [ ] 
-* [ ] 
-* [ ] 
-* [ ] 
-* [ ] 
-* [ ] 
-* [ ] 
+* [ ] http://www.baeldung.com/x-509-authentication-in-spring-security
+* [ ] http://www.baeldung.com/spring-security-track-logged-in-users
+* [ ] http://www.baeldung.com/registration-token-cleanup
+* [ ] http://www.baeldung.com/spring-security-prefilter-postfilter
+* [ ] http://www.baeldung.com/spring-security-run-as-auth
+* [ ] http://www.baeldung.com/spring-security-csrf
+* [ ] http://www.baeldung.com/updating-your-password/
+* [ ] http://www.baeldung.com/registration-password-strength-and-rules
 * [ ] 
 * [ ] 
 * [ ] 
