@@ -6,4 +6,5 @@
 * http://www.appsdeveloperblog.com/requestparam-spring-mvc/
 * http://www.appsdeveloperblog.com/pathvariable-spring-mvc/
 * http://www.appsdeveloperblog.com/spring-mvc-postmapping-getmapping-putmapping-deletemapping/
-*  http://www.baeldung.com/http-put-patch-difference-spring
+* http://www.baeldung.com/http-put-patch-difference-spring
+* [ ] http://www.baeldung.com/spring-new-requestmapping-shortcuts
