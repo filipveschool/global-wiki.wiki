@@ -12,4 +12,4 @@
 * [ ] http://sundaydevblog.com/blog/post/mysql-and-hibernate-with-spring-boot---part-2
 * [ ] https://www.javaquery.com/2018/04/interacting-with-mysql-database-using.html
 * [ ] http://www.baeldung.com/spring-data-repositories
-* [ ] 
+* [ ] http://www.baeldung.com/spring-data-java-8
