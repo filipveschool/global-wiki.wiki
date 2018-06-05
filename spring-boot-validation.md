@@ -23,6 +23,8 @@
 * [ ] https://www.javaquery.com/2018/02/constraints-validation-for-user-inputs.html
 
 
+* [ ] https://www.javaquery.com/2018/02/passing-and-validating-requestparam-in.html
+
 ## important
 
 * [ ] https://docs.jboss.org/hibernate/stable/validator/reference/en-US/html_single/#section-message-interpolation
