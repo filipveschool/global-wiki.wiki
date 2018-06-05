@@ -1,4 +1,5 @@
 ## validation
+* [ ] http://www.baeldung.com/spring-mvc-custom-validator
 * [ ] https://blog.codecentric.de/en/2017/11/dynamic-validation-spring-boot-validation/
 * [ ] http://www.springboottutorial.com/spring-boot-validation-for-rest-services
 * [ ] http://www.baeldung.com/spring-data-rest-validators
