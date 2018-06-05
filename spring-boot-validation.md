@@ -20,6 +20,8 @@
 * [ ] https://lmonkiewicz.com/programming/get-noticed-2017/spring-boot-rest-request-validation/
 * [ ] http://dolszewski.com/spring/custom-validation-annotation-in-spring/
 * [ ] https://medium.com/@ladislavGazo/jsr-303-validation-modularity-in-spring-boot-multi-module-project-ee22c2569c34
+* [ ] https://www.javaquery.com/2018/02/constraints-validation-for-user-inputs.html
+
 
 ## important
 
