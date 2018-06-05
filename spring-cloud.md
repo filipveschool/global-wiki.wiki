@@ -4,9 +4,9 @@
 * [ ] http://www.baeldung.com/intro-to-feign
 * [ ] http://www.baeldung.com/spring-cloud-netflix-eureka
 * [ ] http://www.baeldung.com/hystrix-integration-with-spring-aop
-* [ ] 
-* [ ] 
-* [ ] 
+* [ ] http://www.baeldung.com/spring-cloud-rest-client-with-netflix-ribbon
+* [ ] http://www.baeldung.com/spring-cloud-netflix-hystrix
+* [ ] http://www.baeldung.com/spring-rest-with-zuul-proxy
 * [ ] 
 * [ ] 
 * [ ] 
