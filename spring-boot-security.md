@@ -54,11 +54,11 @@
 * [ ] http://www.baeldung.com/spring-security-logout
 * [ ] http://www.baeldung.com/security-none-filters-none-access-permitAll
 * [ ] http://www.baeldung.com/authentication-against-a-third-party-service
-* [ ] 
-* [ ] 
-* [ ] 
-* [ ] 
-* [ ] 
+* [ ] https://stackoverflow.com/questions/41075086/spring-security-how-to-validate-password-length
+* [ ] http://www.baeldung.com/get-user-in-spring-security
+* [ ] http://javaninja.net/2014/02/when-the-spring-security-principal-isnt-enough-in-a-spring-mvc-controller/
+* [ ] http://blog.bafoly.com/2016/06/getting-current-authenticated-user-in-spring-rest-controller/
+* [ ] https://stackoverflow.com/questions/8764545/how-to-get-active-users-userdetails
 * [ ] 
 * [ ] 
 * [ ] 
