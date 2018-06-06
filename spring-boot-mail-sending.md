@@ -10,3 +10,4 @@
 * [ ] https://hellokoding.com/email-verification-example-with-spring-boot-mysql-docker-compose/
 * [ ] http://therealdanvega.com/blog/2016/01/13/sending-async-emails-in-spring
 * [ ] http://dolszewski.com/spring/sending-html-mail-with-spring-boot-and-thymeleaf/
+* [ ] https://memorynotfound.com/category/mail/
