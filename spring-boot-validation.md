@@ -29,6 +29,8 @@
 * [ ] https://medium.com/@ladislavGazo/jsr-303-validation-modularity-in-spring-boot-multi-module-project-ee22c2569c34
 * [ ] https://www.javaquery.com/2018/02/constraints-validation-for-user-inputs.html
 * [ ] http://www.baeldung.com/javax-validation-method-constraints
+* [ ] http://javasampleapproach.com/spring-framework/create-custom-validation-spring
+* [ ] https://www.javadevjournal.com/spring-mvc/spring-mvc-custom-validator/
 
 * [ ] https://www.javaquery.com/2018/02/passing-and-validating-requestparam-in.html
 
