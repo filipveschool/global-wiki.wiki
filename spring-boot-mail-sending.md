@@ -11,3 +11,4 @@
 * [ ] http://therealdanvega.com/blog/2016/01/13/sending-async-emails-in-spring
 * [ ] http://dolszewski.com/spring/sending-html-mail-with-spring-boot-and-thymeleaf/
 * [ ] https://memorynotfound.com/category/mail/
+* [ ] https://memorynotfound.com/category/spring-framework/spring-mail/
