@@ -1,5 +1,6 @@
 ## validation
 * [x] http://www.baeldung.com/spring-mvc-custom-validator
+* [ ] https://g00glen00b.be/spring-form-validation/
 * [ ] http://www.baeldung.com/registration-password-strength-and-rules
 * [ ] http://www.baeldung.com/spring-dynamic-dto-validation
 * [ ] http://www.baeldung.com/global-error-handler-in-a-spring-rest-api
