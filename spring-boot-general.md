@@ -1,5 +1,7 @@
 * [ ] https://www.codebyamir.com/blog/monolithic-vs-microservices-architecture
 
+* [ ] https://memorynotfound.com/category/spring-framework/spring-boot/
+
 * [ ] https://www.codebyamir.com/blog/understanding-preventing-csrf
 
 * [ ] https://dzone.com/articles/otp-one-time-password-using-spring-boot-web-applic
