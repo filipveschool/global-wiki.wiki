@@ -14,3 +14,4 @@
 * [ ] http://www.baeldung.com/spring-data-repositories
 * [ ] http://www.baeldung.com/spring-data-java-8
 * [ ] https://g00glen00b.be/spring-data-jpa/
+* [ ] https://memorynotfound.com/category/spring-framework/spring-data/
