@@ -25,6 +25,6 @@
 * [ ] https://g00glen00b.be/unit-testing-mockito-assertj/
 * [ ] https://g00glen00b.be/spring-boot-rest-assured/
 * [ ] https://g00glen00b.be/mocking-met-mockito/
-* [ ] 
-* [ ] 
+* [ ] https://memorynotfound.com/junit-tutorials/
+* [ ] https://memorynotfound.com/category/testing/mockito/
 * [ ] 
