@@ -1,1 +1,1 @@
-* [ ] http://www.baeldung.com/spring-request-response-body
+* [x] http://www.baeldung.com/spring-request-response-body
