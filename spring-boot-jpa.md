@@ -13,3 +13,4 @@
 * [ ] https://www.javaquery.com/2018/04/interacting-with-mysql-database-using.html
 * [ ] http://www.baeldung.com/spring-data-repositories
 * [ ] http://www.baeldung.com/spring-data-java-8
+* [ ] https://g00glen00b.be/spring-data-jpa/
