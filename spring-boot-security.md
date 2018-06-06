@@ -1,6 +1,7 @@
 # security
 
 * [ ] http://www.appsdeveloperblog.com/encrypt-user-password-with-spring-security/
+* [ ] https://memorynotfound.com/category/spring-framework/spring-security/
 * [ ] https://g00glen00b.be/spring-security-database/
 * [ ] https://g00glen00b.be/securing-your-rest-api-with-spring-security/
 * [ ] http://www.appsdeveloperblog.com/token-based-authentication-example/
