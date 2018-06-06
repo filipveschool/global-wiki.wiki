@@ -1,7 +1,7 @@
 #links over angularjs
 
 * [ ] https://g00glen00b.be/authentication-angular/
-* [ ] 
+* [ ] https://g00glen00b.be/ngrx-store/
 * [ ] 
 * [ ] 
 * [ ] 
