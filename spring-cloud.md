@@ -7,8 +7,8 @@
 * [ ] http://www.baeldung.com/spring-cloud-rest-client-with-netflix-ribbon
 * [ ] http://www.baeldung.com/spring-cloud-netflix-hystrix
 * [ ] http://www.baeldung.com/spring-rest-with-zuul-proxy
-* [ ] 
-* [ ] 
+* [ ] https://g00glen00b.be/spring-boot-netflix-zuul/
+* [ ] https://github.com/spring-cloud/spring-cloud-gateway
 * [ ] 
 * [ ] 
 * [ ] 
