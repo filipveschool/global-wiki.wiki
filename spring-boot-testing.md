@@ -19,13 +19,12 @@
 * [ ] http://www.baeldung.com/mockito-behavior
 * [ ] http://www.baeldung.com/mockito-verify
 * [ ] http://www.baeldung.com/injecting-mocks-in-spring
+* [ ] https://g00glen00b.be/testing-modern-web-applications/
+* [ ] https://g00glen00b.be/spring-boot-selenium/
+* [ ] https://g00glen00b.be/testing-spring-data-repository/
+* [ ] https://g00glen00b.be/unit-testing-mockito-assertj/
+* [ ] https://g00glen00b.be/spring-boot-rest-assured/
+* [ ] https://g00glen00b.be/mocking-met-mockito/
 * [ ] 
 * [ ] 
 * [ ] 
-* [ ] 
-* [ ] 
-* [ ] 
-* [ ] 
-* [ ] 
-* [ ] 
-
