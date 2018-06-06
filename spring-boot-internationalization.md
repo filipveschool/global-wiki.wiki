@@ -1,4 +1,5 @@
 * [x] https://phraseapp.com/blog/posts/spring-boot-internationalization/
+* [ ] https://g00glen00b.be/spring-internationalization-i18n/
 * [ ] http://leon.radley.se/2017/01/spring-boot-message-source-urls/
 * [ ] https://blog.andresteingress.com/2017/10/06/spring-messagesource-beans.html
 * [ ] https://www.javadevjournal.com/spring-boot/spring-boot-internationalization/
