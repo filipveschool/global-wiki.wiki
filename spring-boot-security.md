@@ -1,6 +1,7 @@
 # security
 
 * [ ] http://www.appsdeveloperblog.com/encrypt-user-password-with-spring-security/
+* [ ] https://g00glen00b.be/securing-your-rest-api-with-spring-security/
 * [ ] http://www.appsdeveloperblog.com/token-based-authentication-example/
 * [ ] http://www.appsdeveloperblog.com/restful-web-service-authenticate-user-issue-access-token/
 * [ ] http://www.appsdeveloperblog.com/encrypt-user-password-example-java/
