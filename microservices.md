@@ -5,5 +5,5 @@
 * [ ] https://g00glen00b.be/spring-boot-netflix-hystrix/
 * [ ] https://g00glen00b.be/using-netflix-stack-spring-boot-ribbon/
 * [ ] https://g00glen00b.be/using-the-netflix-stack-with-spring-boot-eureka/
-* [ ] 
+* [ ] https://memorynotfound.com/category/spring-framework/spring-cloud/
 * [ ] 
